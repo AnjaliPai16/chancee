@@ -7,7 +7,7 @@ function Navbar() {
   const navLinks = [
     ["Home", "/launcher"],
     
-    ["Games", "/Games/games"],
+    ["Games", "/games/games"],
     ["Contact us", "/ContactUs"]
   ];
 
@@ -60,7 +60,7 @@ function Navbar() {
   </a>
 
   <a
-    href="./Games/games"
+    href="./games/games"
     className="text-base font-normal text-gray-400 transition-all duration-200 hover:text-white"
   >
     Games
@@ -85,7 +85,7 @@ function Navbar() {
           </a>
 
           <a
-            href="./Games/games"
+            href="./games/games"
             className="text-base font-normal text-gray-400 transition-all duration-200 hover:text-white"
           >
             Games
